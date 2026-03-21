@@ -1,7 +1,7 @@
 # 2023100067-automation-mengjianing-homework1
  OpenCV 图像处理基础实验
 
-本实验使用 OpenCV 和 NumPy 实现基本的图像读取、信息输出、灰度转换、显示与保存，并进行了简单的裁剪操作。所有代码均带有详细注释，适合初学者学习 OpenCV 基础。
+本实验使用 OpenCV 和 NumPy 实现基本的图像读取、信息输出、灰度转换、显示与保存，并进行了简单的裁剪操作。
 
 实验环境
 操作系统：Linux (Ubuntu 20.04) / Windows 11 (WSL2)
